@@ -2,15 +2,15 @@ import os
 
 class Config(object):
     # Telegram Bot ka token
-    BOT_TOKEN = "7632724382:AAH8j09VwOCeQd2THldBjEbw5-T8WNOBOKI"
+    BOT_TOKEN = "8845257213:AAEBZtA72mIeQxls8aC8XxcawKObIo3y8D8"
     # Telegram API ki ID
-    API_ID = "21537501"
-    API_HASH = "02d8ef0eae2926ec4fd0cbff05ec0737"
-    ADMIN_ID = [7891840370]
+    API_ID = "22114233"
+    API_HASH = "d7abcec5c967414fadb1d438fa05ebea"
+    ADMIN_ID = [1403488629]
     # MongoDB database ka URL
-    DB_URL = "mongodb+srv://bnnnndrrr:S3qEHo4sxhy4D7w5@cluster0.r1d1hvh.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
+    DB_URL = "mongodb+srv://omh87299_db_user:9oNnVAlCFuciez93@cluster0.pgcg7ql.mongodb.net/?appName=Cluster0"
     # Database ka naam
-    DB_NAME = "jaipal"
+    DB_NAME = "Sehaj"
     # Text log channel ki ID
     TXT_LOG = "-1005781411383"
     # Authentication log channel ki ID
@@ -22,9 +22,9 @@ class Config(object):
     # Main channel ki ID
     CHANNEL = "-1005781411383"
     # Channel ka link
-    CH_URL = "https://t.me/+jrIvAHyJsIBhZDc1"
+    CH_URL = "https://t.me/tenK222"
     # Bot ke owner ka Telegram link
-    OWNER = "https://t.me/anyone"
+    OWNER = "@TenKtenKK_bot"
     # Thumbnail image ka URL
     THUMB_URL = "https://i.ibb.co/Mv0cMh6/67e3ea172e5c6.jpg" #Replace by with your Thumb URL
      #Replace by with your Thumb URL
