@@ -12,15 +12,15 @@ class Config(object):
     # Database ka naam
     DB_NAME = "jaipal"
     # Text log channel ki ID
-    TXT_LOG = "-1002625911951"
+    TXT_LOG = "-1005781411383"
     # Authentication log channel ki ID
-    AUTH_LOG = "-1002563287858"
+    AUTH_LOG = "-1005604127525"
     # Hit log channel ki ID
-    HIT_LOG = "-1002563287858"
+    HIT_LOG = "-1005604127525"
     # DRM dump channel ki ID
-    DRM_DUMP = "-1002563287858"
+    DRM_DUMP = "-1005604127525"
     # Main channel ki ID
-    CHANNEL = "-1002625911951"
+    CHANNEL = "-1005781411383"
     # Channel ka link
     CH_URL = "https://t.me/+jrIvAHyJsIBhZDc1"
     # Bot ke owner ka Telegram link
